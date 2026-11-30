@@ -1,10 +1,15 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "app.stavora",
       "sha256_cert_fingerprints": [
+        "F3:18:8A:F8:A2:3B:CB:B4:D9:23:EB:0B:AF:02:37:06:2D:2A:0E:69:CC:1A:06:C4:0F:E4:18:29:4D:B2:98:E4",
+        "71:BB:B6:B1:63:8D:6D:8D:CC:BB:AE:87:1A:FD:1F:4A:4C:70:68:DF:41:AA:1E:F5:D3:48:45:32:48:C5:8A:D6",
+        "8B:F6:DD:54:4D:95:5D:30:7A:3B:47:51:45:8C:6F:E4:E6:07:8E:95:D0:E1:91:87:6F:44:3F:AE:BA:68:58:A1",
         "FA:C6:17:45:DC:09:03:78:6F:B9:ED:E6:2A:96:2B:39:9F:73:48:F0:BB:6F:89:9B:83:32:66:75:91:03:3B:9C"
       ]
     }
