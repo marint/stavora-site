@@ -164,6 +164,8 @@
   .cta { text-align: center; }
   .cta .icon { width: 96px; height: 96px; border-radius: 24px; margin: 0 auto 24px; box-shadow: var(--shadow); }
   .cta .actions { justify-content: center; }
+  
+  @media (max-width: 560px) { .actions { flex-direction: column; align-items: stretch; } .actions .btn { justify-content: center; } .cta .actions { max-width: 360px; margin-inline: auto; } }
 
   footer { padding: 40px 0 56px; border-top: 1px solid var(--line); color: var(--ink-mute); font-size: 14px; }
   footer .wrap { display: grid; gap: 10px; }
@@ -344,9 +346,9 @@
     <div class="wrap">
       <img class="icon" src="../assets/icon-512.png" alt="" width="96" height="96">
       <h2>Kokeile testiversiota</h2>
-      <p class="intro" style="margin-inline:auto">Stavora on avoimessa testissä. Se on tehty tabletille, iPadille ja Android-tableteille, ja toimii myös puhelimessa. iPhonella ja iPadilla testiversio asennetaan Applen TestFlight-sovelluksella.</p>
+      <p class="intro" style="margin-inline:auto">Stavora on avoimessa testissä. Se on tehty tabletille, iPadille ja Android-tableteille, ja toimii myös puhelimessa. iPadilla ja iPhonella testiversio asennetaan Applen TestFlight-sovelluksella.</p>
       <div class="actions">
-        <a class="btn primary" href="https://testflight.apple.com/join/T91KYqMu">iPhone ja iPad (TestFlight)</a>
+        <a class="btn primary" href="https://testflight.apple.com/join/T91KYqMu">iPad ja iPhone (TestFlight)</a>
         <a class="btn primary" href="https://play.google.com/store/apps/details?id=app.stavora">Android (Google Play)</a>
       </div>
     </div>
